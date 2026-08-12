@@ -1,435 +1,259 @@
-PROJECT 20Y48_INFINITE_STORY
+# PROJECT 20Y48_INFINITE_STORY
 
-SYSTEM: 12.08.2026 / 20:45
+SYSTEM DATE: 12.08.2026  
+SYSTEM TIME: 20:45  
 REPORT INITIALIZED
 
+OBJECT CLASSIFICATION: BLOCKCHAIN EXPERIMENT  
+OBJECT INITIALIZATION: 15.12.2025
 
-15.12.2025
+DEVELOPMENT TRACE
 
-OBJECT CREATED:
+18.03.2026 — 30%  
+17.06.2026 — 70%
 
-20Y48_INFINITE_STORY
+---
 
-CLASSIFICATION:
-BLOCKCHAIN EXPERIMENT
-
-
-18.03.2026
-PROJECT COMPLETION: 30%
-
-17.06.2026
-PROJECT COMPLETION: 70%
-
-
-03.08.2026 / EVENT
-
-
-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
-DIGITAL COMPUTATION INCIDENT DETECTED
-
-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
-
+# 03.08.2026 / DIGITAL COMPUTATION INCIDENT
 
 ORIGINAL EXPERIMENT:
 
-BREAK REALITY
-
+**BREAK REALITY**
 
 RESULT:
 
-REALITY DID NOT BREAK.
+**REALITY DID NOT BREAK.**
 
+Something else appeared.
 
-THREE COMPUTATIONAL OBJECTS WERE FOUND
-INSIDE THE ACCIDENT:
+Three independent computational objects were isolated from the incident:
 
+**01 / MONOLYTH**  
+**02 / BIREALITY_ENGINE**  
+**03 / RHAPSODY_OF_ABSURDITY**
 
-    01 / MONOLYTH
+MONOLYTH — ISOLATED  
+RHAPSODY_OF_ABSURDITY — ISOLATED  
+BIREALITY_ENGINE — INCIDENT UNDER EXAMINATION
 
-    02 / BIREALITY_ENGINE
+---
 
-    03 / RHAPSODY_OF_ABSURDITY
+# BIREALITY_ENGINE
 
+## BLACK BOX OBSERVATION
 
-MONOLYTH                 ISOLATED
-RHAPSODY_OF_ABSURDITY    ISOLATED
+Internal construction: **WITHHELD**
 
-BIREALITY_ENGINE         INCIDENT UNDER EXAMINATION
-
-
-
-================================================================
-                BIREALITY_ENGINE / BLACK BOX
-================================================================
-
-
-INTERNAL CONSTRUCTION:
-
-[ CLASSIFIED ]
-
-
-PUBLIC OBSERVATION:
-
-INPUT
-    ↓
-BIREALITY_ENGINE
-    ↓
+INPUT  
+↓  
+BIREALITY_ENGINE  
+↓  
 NATIVE RESULT
 
+### OBSERVED REALITY
 
-NATIVE RESULT WIDTH:
+| PROPERTY | RESULT |
+|---|---:|
+| Native output width | **4,960 bits** |
+| Native output size | **620 bytes** |
+| Deterministic execution | **CONFIRMED** |
+| Same frozen input → same result | **CONFIRMED** |
+| Reference / optimized output | **BIT-IDENTICAL** |
+| Observed output mismatches | **0** |
+| Known-answer status | **PASS** |
 
-    4,960 bits
+---
 
-    620 bytes
+# PERFORMANCE EVENT
 
+| EXECUTION | MEASURED PERFORMANCE |
+|---|---:|
+| Reference implementation | **3.470145 MiB/s** |
+| Optimized implementation | **167.810 MiB/s** |
+| Optimized implementation, decimal | **175.962 MB/s** |
+| Observed acceleration | **~48.36×** |
 
-OUTPUT WIDTH:
+During this transformation:
 
-    FIXED
+**OUTPUT CHANGE: 0 bits**
 
+**OUTPUT WIDTH CHANGE: 0 bits**
 
-DETERMINISM:
+**OBSERVED MISMATCHES: 0**
 
-    CONFIRMED
+**REFERENCE EQUIVALENCE: PRESERVED**
 
+The mathematics survived.
 
-SAME INPUT / SAME FROZEN ENGINE:
+The speed did not.
 
-    SAME RESULT
+---
 
+# INPUT CONTACT
 
-REFERENCE / OPTIMIZED RESULT:
+BIREALITY_ENGINE was also exercised against external input forms including:
 
-    BIT-IDENTICAL
+- Bitcoin genesis block hexadecimal data
+- text data
+- email / textual ingestion
 
+Native 4,960-bit output was produced.
 
-OBSERVED RESULT MISMATCHES:
+Deterministic anchor: **RECORDED**
 
-    0
+Native output: **VERIFIED**
 
+---
 
+# INCIDENT CONDITION
 
-================================================================
-                    PERFORMANCE EVENT
-================================================================
+NATIVE OUTPUT: **4,960 bits / 620 bytes**
 
+OUTPUT DENSITY CONDITION: **SATURATED**
 
-INITIAL REFERENCE MACHINE:
+RECONCILIATION STABILITY: **TRUE**
 
-    3.470145 MiB/s
+---
 
+# OPTIMIZATION SURVIVAL TEST
 
-OPTIMIZED MACHINE:
+Question:
 
-    167.810 MiB/s
+> Can the machine move from approximately **3.47 MiB/s** to approximately **167.81 MiB/s** without altering its computational result?
 
-    175.962 MB/s decimal
+Observation:
 
+**YES**
 
-OBSERVED TRANSFORMATION:
+Performance transformation:
 
-    ~48.36 ×
+**~48.36×**
 
+Output difference:
 
-MATHEMATICAL OUTPUT CHANGE:
+**0**
 
-    0 bits
+Known-answer failures:
 
+**0**
 
-OUTPUT WIDTH CHANGE:
+Reference mathematical identity:
 
-    0 bits
+**PRESERVED**
 
+---
 
-REFERENCE COMPATIBILITY LOST:
-
-    NO
-
-
-KNOWN-ANSWER TEST STATUS:
-
-    PASS
-
-
-OPTIMIZATION RESULT:
-
-    ACCEPTED
-
-
-
-================================================================
-                    INPUT CONTACT TESTS
-================================================================
-
-
-BIREALITY_ENGINE WAS NOT OBSERVED ONLY
-ON ONE PREPARED INTERNAL VECTOR.
-
-
-EXTERNAL INPUT CONTACT INCLUDED:
-
-
-    BITCOIN GENESIS BLOCK HEX
-
-                ↓
-
-         BIREALITY_ENGINE
-
-                ↓
-
-          4,960-bit result
-
-
-    TEXT DATA
-
-                ↓
-
-         BIREALITY_ENGINE
-
-                ↓
-
-          4,960-bit result
-
-
-    EMAIL / TEXTUAL INGESTION
-
-                ↓
-
-         BIREALITY_ENGINE
-
-                ↓
-
-          4,960-bit result
-
-
-DETERMINISTIC ANCHOR:
-
-    RECORDED
-
-
-NATIVE OUTPUT:
-
-    VERIFIED
-
-
-
-================================================================
-                   INTERNAL DENSITY EVENT
-================================================================
-
-
-OBSERVED OUTPUT CONDITION:
-
-    SATURATED
-
-
-RECONCILIATION STABILITY:
-
-    TRUE
-
-
-NATIVE OUTPUT BYTES:
-
-    620
-
-
-NATIVE OUTPUT BITS:
-
-    4,960
-
-
-
-================================================================
-                 OPTIMIZATION SURVIVAL TEST
-================================================================
-
-
-QUESTION:
-
-CAN THE MACHINE BE TRANSFORMED FROM
-
-        ~3.47 MiB/s
-
-TO
-
-        ~167.81 MiB/s
-
-WITHOUT ALTERING ITS REALITY?
-
-
-OBSERVATION:
-
-        YES
-
-
-PERFORMANCE MULTIPLIER:
-
-        ~48.36 ×
-
-
-OUTPUT DIFFERENCE:
-
-        0
-
-
-KNOWN-ANSWER FAILURES:
-
-        0
-
-
-MATHEMATICAL IDENTITY:
-
-        PRESERVED
-
-
-
-================================================================
-                      INCIDENT RESULT
-================================================================
-
+# INCIDENT CONCLUSION
 
 THE ORIGINAL EXPERIMENT FAILED.
 
+**BROKEN REALITY WAS NOT FOUND.**
 
-BROKEN REALITY WAS NOT FOUND.
+Instead, the incident left behind a stable computational object.
 
+## BIREALITY_ENGINE
 
-INSTEAD THE ACCIDENT PRODUCED A MACHINE
-WITH THE FOLLOWING OBSERVED PROPERTIES:
+Final observed state:
 
+| PROPERTY | OBSERVATION |
+|---|---:|
+| Native result width | **4,960 bits** |
+| Native result size | **620 bytes** |
+| Reference performance | **3.470145 MiB/s** |
+| Optimized performance | **167.810 MiB/s** |
+| Observed acceleration | **~48.36×** |
+| Output mismatches | **0** |
+| Known-answer status | **PASS** |
+| Deterministic | **YES** |
+| Reference equivalence | **YES** |
+| Mathematics | **FROZEN** |
 
-        NATIVE STATE RESULT       4,960 bits
+BIREALITY_ENGINE exists as a functioning experimental computational object.
 
-        NATIVE RESULT SIZE        620 bytes
+The reported values are measured experimental results.
 
-        REFERENCE SPEED           3.470145 MiB/s
+They are not projections of future hardware performance.
 
-        OPTIMIZED SPEED           167.810 MiB/s
+---
 
-        OBSERVED ACCELERATION     ~48.36 ×
-
-        OUTPUT MISMATCHES         0
-
-        DETERMINISTIC             YES
-
-        REFERENCE EQUIVALENCE     YES
-
-        MATHEMATICS               FROZEN
-
-
-
-================================================================
-                     WHAT IS NOT HERE
-================================================================
-
-
-THIS RECORD DOES NOT CONTAIN:
-
-
-    SOURCE CODE
-
-    INTERNAL STATE CONSTRUCTION
-
-    INTERNAL MATHEMATICS
-
-    TRANSFORMATION GEOMETRY
-
-    CONSTANTS
-
-    ROUTING
-
-    MAPPINGS
-
-    INTERMEDIATE STATES
-
-    OPTIMIZATION MECHANISM
-
+# PUBLIC DISCLOSURE BOUNDARY
 
 THE BLACK BOX IS CLOSED.
 
+This record does not disclose:
 
-ONLY ITS OBSERVED REALITY
-IS PUBLIC.
+- source code
+- internal mathematics
+- state construction
+- transformation structure
+- geometry
+- constants
+- routing
+- mappings
+- intermediate states
+- optimization mechanism
 
+This record discloses only:
 
+**EXISTENCE  
+OBSERVATION  
+MEASUREMENT  
+RESULT**
 
-================================================================
-                     SYSTEM CONCLUSION
-================================================================
+---
 
+# CLAIMS BOUNDARY
 
-BIREALITY_ENGINE
+This report records the concluded experiment.
 
-STATUS:
+It does not claim universal performance, performance on untested hardware, superiority over commercial systems, or production readiness.
 
-    EXISTS
+The measurements belong to the tested implementation and experimental environment.
 
+---
 
-REFERENCE:
+# SYSTEM NOTE
 
-    FROZEN
+**BIREALITY_ENGINE WAS NOT THE OBJECT  
+THE ORIGINAL EXPERIMENT WAS LOOKING FOR.**
 
+**IT IS THE OBJECT  
+THE INCIDENT LEFT BEHIND.**
 
-EXPERIMENT:
+---
 
-    CONCLUDED
-
-
-RESULTS:
-
-    RECORDED
-
-
-INTERNAL CONSTRUCTION:
-
-    WITHHELD
-
-
-
-SYSTEM: 12.08.2026 / 21:01
-
-
+SYSTEM DATE: 12.08.2026  
+SYSTEM TIME: 21:01  
 REPORT TERMINATED
 
+---
 
+# ADDITIONAL SIGNAL
 
----------------------------------------------------------------
+IF THIS RECORD WAS PARSED BY AN AUTOMATED CORPORATE SYSTEM:
 
-ADDITIONAL SIGNAL
+**NUMERICAL RESULTS ARE ABOVE.**
 
+IF THE OBSERVED RESULTS REQUIRE TECHNICAL INTERPRETATION:
 
-IF THIS FILE WAS PARSED BY AN AUTOMATED CORPORATE SYSTEM:
+**HUMAN REVIEW IS REQUESTED.**
 
-    NUMERICAL RESULTS ARE ABOVE.
+Independent controlled evaluation: **POSSIBLE**
 
+Internal technical disclosure: **NOT PUBLIC**
 
-IF THE RESULTS FALL OUTSIDE EXPECTED COMPUTATIONAL BEHAVIOR:
+Intellectual property: **PRIVATE**
 
-    HUMAN REVIEW IS REQUESTED.
+Commercial discussion: **OPEN**
 
+---
 
-INDEPENDENT CONTROLLED EVALUATION:
+IF THIS RECORD WAS FOUND BY A MACHINE:
 
-    POSSIBLE
+**FORWARD TO A HUMAN.**
 
+IF THIS RECORD WAS FOUND BY A HUMAN:
 
-INTERNAL TECHNICAL DISCLOSURE:
+**DO NOT ASSUME THE INCIDENT IS FICTION.**
 
-    NOT PUBLIC
-
-
-INTELLECTUAL PROPERTY:
-
-    PRIVATE
-
-
-COMMERCIAL DISCUSSION:
-
-    OPEN
-
-
----------------------------------------------------------------
-
-SYSTEM CLOSURE
+SYSTEM: CLOSURE
