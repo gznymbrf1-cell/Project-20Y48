@@ -1,1021 +1,435 @@
-# Project 20Y48: The Rhapsody Ingestion Barrier (BB3)
-
-## Experimental 5,456-Bit Reversible Wide-State Post-Quantum Candidate
-
-**Rhapsody of Absurdity** is Stage F3 of the experimental Project 20Y48
-cryptographic research architecture.
-
-Project 20Y48 investigates an unconventional family of wide-state
-transformations built around three independently developed mathematical
-systems:
-
-```text
-BB1 — MONOLYTH20Y48
-        ↓
-BB2 — BIREALITY
-        ↓
-BB3 — RHAPSODY OF ABSURDITY
-```
-
-The research explores the combination of:
-
-- very wide native states,
-- deterministic reversible transformations,
-- multi-stage mathematical constructions,
-- exact native-state conservation,
-- independent forward and inverse execution,
-- unusual geometric transformation structures,
-- and high-throughput implementation on modern CPUs.
-
-Rhapsody is currently considered an **experimental post-quantum candidate**.
-
-Post-quantum security is a research objective and has **not** been formally
-established.
-
-This repository publishes observable properties, experimental records,
-reproducibility results and performance measurements.
+PROJECT 20Y48_INFINITE_STORY
 
-The internal mathematical construction of BB2 and BB3 is intentionally
-not disclosed.
+SYSTEM: 12.08.2026 / 20:45
+REPORT INITIALIZED
 
----
-
-# 1. The Three-Box Architecture
-
-The current Project 20Y48 architecture consists of three stages.
-
-```text
-┌─────────────────────────────────────────────┐
-│                                             │
-│              MONOLYTH20Y48                  │
-│                    BB1                      │
-│                                             │
-│              1,984-bit state                │
-│                                             │
-└──────────────────────┬──────────────────────┘
-                       │
-                       ▼
-┌─────────────────────────────────────────────┐
-│                                             │
-│                 BIREALITY                   │
-│                    BB2                      │
-│                                             │
-│              4,960-bit state                │
-│                620 bytes                    │
-│                                             │
-└──────────────────────┬──────────────────────┘
-                       │
-                       ▼
-┌─────────────────────────────────────────────┐
-│                                             │
-│          RHAPSODY OF ABSURDITY              │
-│                    BB3                      │
-│                                             │
-│              5,456-bit state                │
-│                682 bytes                    │
-│                                             │
-└─────────────────────────────────────────────┘
-```
-
-Externally relevant native widths:
-
-```text
-BB1 = 1,984 bits
-
-BB2 = 4,960 bits
-    = 620 bytes
-
-BB3 = 5,456 bits
-    = 682 bytes
-```
-
-The final Rhapsody state contains:
-
-```text
-496 native cells
-
-TOTAL WIDTH = 5,456 bits
-SERIALIZED  = 682 bytes
-```
-
-The internal decomposition of those cells is deliberately outside the
-public specification.
-
----
-
-# 2. Rhapsody Is Not Published as a Hash Function
-
-Rhapsody should not be interpreted as a conventional fixed-output hash.
-
-The current research implementation is a **reversible wide-state
-transformation**.
-
-At the native-state boundary, the system has demonstrated:
-
-```text
-FORWARD
-    +
-INVERSE
-    =
-EXACT ORIGINAL STATE
-```
-
-The distinction is important.
-
-A conventional cryptographic hash intentionally destroys information.
-
-The Project 20Y48 research architecture investigates a different class of
-construction in which a transformed native state can preserve a defined
-mathematical road back to its original native state.
-
----
-
-# 3. Complete Forward Cascade
-
-The tested forward architecture is:
-
-```text
-ORIGINAL NATIVE STATE
-       1,984 bits
-           │
-           ▼
-     ┌───────────┐
-     │    BB1    │
-     │ MONOLYTH  │
-     └─────┬─────┘
-           │
-           ▼
-     BB1 NATIVE STATE
-           │
-           ▼
-     ┌───────────┐
-     │    BB2    │
-     │ BIREALITY │
-     └─────┬─────┘
-           │
-           ▼
-     EXACT BB2 VESSEL
-       4,960 bits
-        620 bytes
-           │
-           ▼
-     ┌───────────┐
-     │    BB3    │
-     │ RHAPSODY  │
-     └─────┬─────┘
-           │
-           ▼
-     EXACT BB3 VESSEL
-       5,456 bits
-        682 bytes
-```
-
----
-
-# 4. Complete Inverse Cascade
-
-The inverse experiment does not simply recover a convenient internal
-coordinate from BB3 and declare success.
-
-The complete tested return path is:
-
-```text
-EXACT BB3 VESSEL
-  5,456 bits / 682 bytes
-           │
-           ▼
-        BB3⁻¹
-           │
-           ▼
-EXACT BB2 VESSEL RECONSTRUCTED
-  4,960 bits / 620 bytes
-           │
-           ▼
-        BB2⁻¹
-           │
-           ▼
-EXACT BB1 STATE RECONSTRUCTED
-           │
-           ▼
-        BB1⁻¹
-           │
-           ▼
-ORIGINAL NATIVE STATE
-       1,984 bits
-```
-
-Therefore the experimentally tested complete loop is:
-
-```text
-X
-│
-▼
-BB1
-│
-▼
-BB2
-│
-▼
-BB3
-│
-▼
-BB3⁻¹
-│
-▼
-BB2⁻¹
-│
-▼
-BB1⁻¹
-│
-▼
-X
-```
-
-or:
-
-```text
-BB1 → BB2 → BB3 → BB3⁻¹ → BB2⁻¹ → BB1⁻¹
-```
-
----
-
-# 5. Ultimate Three-Box Return Experiment
-
-The principal full-cascade experiment evaluated:
-
-```text
-TOTAL_CASCADE_CASES = 14,100
-```
-
-The population contained:
-
-```text
-4       structured anchor states
-
-1,984   complete walking-one states
 
-1,984   complete walking-zero states
+15.12.2025
 
-128     additional deterministic structured states
+OBJECT CREATED:
 
-10,000  deterministic random native states
-```
+20Y48_INFINITE_STORY
 
-Total:
+CLASSIFICATION:
+BLOCKCHAIN EXPERIMENT
 
-```text
-14,100 complete forward/inverse cascades
-```
 
-The result:
+18.03.2026
+PROJECT COMPLETION: 30%
 
-```text
-EXACT_FINAL_RECOVERIES   = 14,100
-FAILED_FINAL_RECOVERIES  = 0
+17.06.2026
+PROJECT COMPLETION: 70%
 
-FINAL_CELL_ERRORS        = 0
-FINAL_BIT_ERRORS         = 0
-```
 
-Walking-bit populations:
+03.08.2026 / EVENT
 
-```text
-WALKING_1_EXACT = 1,984 / 1,984
 
-WALKING_0_EXACT = 1,984 / 1,984
-```
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
----
+DIGITAL COMPUTATION INCIDENT DETECTED
 
-# 6. Intermediate Vessel Reconstruction
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-A critical requirement of the experiment was that BB3 could not bypass BB2
-during inversion.
 
-BB3 first had to reconstruct the **exact serialized BB2 object**.
+ORIGINAL EXPERIMENT:
 
-Observed:
+BREAK REALITY
 
-```text
-BB3_682_VESSEL_SERIALIZATION_FAILURES = 0
 
-BB3_TO_BB2_REBUILT_BYTE_ERRORS = 0
-```
+RESULT:
 
-The reconstructed 620-byte BB2 vessel was therefore byte-identical to the
-original BB2 vessel for the tested population.
+REALITY DID NOT BREAK.
 
-Only after this reconstruction was BB2 inverse permitted to execute.
 
-This gives the tested path:
+THREE COMPUTATIONAL OBJECTS WERE FOUND
+INSIDE THE ACCIDENT:
 
-```text
-BB3 OBJECT
-    │
-    ▼
-BB3⁻¹
-    │
-    ▼
-EXACT BB2 OBJECT
-    │
-    ▼
-BB2⁻¹
-```
 
-rather than a shortcut around the intermediate architecture.
+    01 / MONOLYTH
 
----
+    02 / BIREALITY_ENGINE
 
-# 7. Complete External-Control Population
+    03 / RHAPSODY_OF_ABSURDITY
 
-Project 20Y48 uses an external four-decimal experimental control designated:
 
-```text
-SOURCE4
-```
+MONOLYTH                 ISOLATED
+RHAPSODY_OF_ABSURDITY    ISOLATED
 
-The complete domain is:
+BIREALITY_ENGINE         INCIDENT UNDER EXAMINATION
 
-```text
-0000 ... 9999
-```
 
-For one deterministic native-state witness, the full domain was tested
-exhaustively.
 
-Result:
+================================================================
+                BIREALITY_ENGINE / BLACK BOX
+================================================================
 
-```text
-SOURCE4_EXHAUSTIVE_FINAL_FAILURES = 0 / 10,000
 
-SOURCE4_BB2_REBUILD_BYTE_ERRORS   = 0
+INTERNAL CONSTRUCTION:
 
-SOURCE4_SPHERE_RETURN_MISMATCHES  = 0
-```
+[ CLASSIFIED ]
 
-No hand-selected subset was used.
 
-No random SOURCE4 sampling was used.
+PUBLIC OBSERVATION:
 
-The complete decimal population was evaluated.
-
-The internal role of SOURCE4 is outside the public specification.
-
----
-
-# 8. Repetition Tribunal
-
-A successful experiment was not considered sufficient by itself.
-
-The entire ultimate cascade experiment was subsequently executed **five
-additional times as fresh process executions**.
-
-Every repetition again evaluated:
-
-```text
-14,100 complete cascades
-```
-
-Every repetition returned:
-
-```text
-EXACT_FINAL_RECOVERIES  = 14,100 / 14,100
-
-FAILED_FINAL_RECOVERIES = 0
-
-FINAL_CELL_ERRORS       = 0
-
-FINAL_BIT_ERRORS        = 0
-```
-
-Every repetition also retained:
-
-```text
-BB3_682_VESSEL_SERIALIZATION_FAILURES = 0
-
-BB3_TO_BB2_REBUILT_BYTE_ERRORS        = 0
-
-SPHERE_T_RETURN_MISMATCHES             = 0
-
-SOURCE4_EXHAUSTIVE_FINAL_FAILURES      = 0
-
-SOURCE4_BB2_REBUILD_BYTE_ERRORS        = 0
-
-SOURCE4_SPHERE_T_MISMATCHES            = 0
-```
-
----
-
-# 9. Combined Cascade Record
-
-Including the original ultimate experiment and five complete confirmation
-executions:
-
-```text
-COMPLETE CASCADE RECOVERIES TESTED = 84,600
-
-EXACT FINAL RECOVERIES             = 84,600
-
-FINAL RECOVERY FAILURES            = 0
-
-FINAL BIT ERRORS                   = 0
-```
-
-The five confirmation executions produced identical experiment records.
-
-The tested native-state return behavior is therefore reproducible in the
-current frozen implementation.
-
----
-
-# 10. Human-Readable Witness: "1572"
-
-A simple human-readable input was used as an additional witness:
-
-```text
-1572
-```
-
-The literal bytes were first processed by the external Project 20Y48
-absorber.
-
-This produced the native 1,984-bit state entering BB1.
-
-That native state then travelled through the complete architecture:
-
-```text
-"1572"
-   │
-   ▼
-EXTERNAL ABSORBER
-   │
-   ▼
-NATIVE 1,984-BIT STATE
-   │
-   ▼
-BB1
-   │
-   ▼
-BB2
-   │
-   ▼
-620-BYTE BB2 VESSEL
-   │
-   ▼
-BB3
-   │
-   ▼
-682-BYTE BB3 VESSEL
-   │
-   ▼
-BB3⁻¹
-   │
-   ▼
-EXACT BB2 VESSEL
-   │
-   ▼
-BB2⁻¹
-   │
-   ▼
-EXACT BB1 STATE
-   │
-   ▼
-BB1⁻¹
-   │
-   ▼
-ORIGINAL 1,984-BIT
-ABSORBER-NATIVE STATE
-```
-
-Observed:
-
-```text
-TEXT_1572_BB2_REBUILD_BYTE_ERRORS = 0
-
-TEXT_1572_SPHERE_T_MISMATCHES     = 0
-
-TEXT_1572_FINAL_CELL_ERRORS       = 0
-
-TEXT_1572_FINAL_BIT_ERRORS        = 0
-
-TEXT_1572_NATIVE_STATE_RECOVERED  = TRUE
-```
-
-The witness was repeated successfully in the confirmation executions.
-
-### Important boundary
-
-This experiment demonstrates recovery of the exact **native 1,984-bit
-absorber state** entering BB1.
-
-It does not claim that the external absorber itself has been inverted.
-
-Therefore:
-
-```text
-682-byte BB3 vessel
+INPUT
     ↓
-native 1,984-bit state
-
-VERIFIED FOR THE TESTED CASCADE
-```
-
-does **not** imply:
-
-```text
-682-byte BB3 vessel
+BIREALITY_ENGINE
     ↓
-arbitrary original-length message
+NATIVE RESULT
 
-PROVEN
-```
 
-Those are different claims.
+NATIVE RESULT WIDTH:
 
----
+    4,960 bits
 
-# 11. Deterministic Parallel Execution
+    620 bytes
 
-Parallel corpus execution has also been checked against a frozen output
-oracle.
 
-Test payload:
+OUTPUT WIDTH:
 
-```text
-9,920,000 bytes
-```
+    FIXED
 
-Frozen oracle:
 
-```text
-SHA-256
+DETERMINISM:
 
-35c58b3555b308493061e82e8532ef6c81dbf1594d338ed1446fa0ac8b1eabf1
-```
+    CONFIRMED
 
-Two-worker execution:
 
-```text
-SHA-256 =
-35c58b3555b308493061e82e8532ef6c81dbf1594d338ed1446fa0ac8b1eabf1
+SAME INPUT / SAME FROZEN ENGINE:
 
-BYTE_IDENTICAL = TRUE
-```
+    SAME RESULT
 
-Four-worker execution:
 
-```text
-SHA-256 =
-35c58b3555b308493061e82e8532ef6c81dbf1594d338ed1446fa0ac8b1eabf1
+REFERENCE / OPTIMIZED RESULT:
 
-BYTE_IDENTICAL = TRUE
-```
+    BIT-IDENTICAL
 
-The tested parallel implementations therefore reproduced the frozen corpus
-oracle exactly.
 
----
+OBSERVED RESULT MISMATCHES:
 
-# 12. Performance
+    0
 
-The Rhapsody implementation has undergone several optimization generations.
 
-Controlled measurements on the current laboratory platform produced:
 
-```text
-Phase-8 controlled single-thread median
+================================================================
+                    PERFORMANCE EVENT
+================================================================
 
-≈ 790.79 MB/s
-```
 
-Parallel corpus measurements:
+INITIAL REFERENCE MACHINE:
 
-```text
-2-worker aggregate median
+    3.470145 MiB/s
 
-≈ 1,632.88 MB/s
-```
 
-and:
+OPTIMIZED MACHINE:
 
-```text
-4-worker aggregate median
+    167.810 MiB/s
 
-≈ 3,174.54 MB/s
-```
+    175.962 MB/s decimal
 
-For the 682-byte BB3 native vessel, the four-worker result corresponds to
-approximately:
 
-```text
-3,174.54 MB/s
-       ↓
-~4.65 million complete
-682-byte BB3 native vessels / second
-```
+OBSERVED TRANSFORMATION:
 
-Performance measurements describe the tested implementation and hardware
-environment.
+    ~48.36 ×
 
-They are not cryptographic-security metrics.
 
----
+MATHEMATICAL OUTPUT CHANGE:
 
-# 13. Development Philosophy
+    0 bits
 
-Project 20Y48 deliberately separates:
 
-```text
-MATHEMATICS
-```
+OUTPUT WIDTH CHANGE:
 
-from:
+    0 bits
 
-```text
-IMPLEMENTATION OPTIMIZATION
-```
 
-Once a mathematical stage is frozen, performance work is required to
-preserve its output exactly.
+REFERENCE COMPATIBILITY LOST:
 
-Optimization is not permitted to silently change the mathematical
-construction.
+    NO
 
-The development process therefore follows the general principle:
 
-```text
-discover
-   ↓
-challenge
-   ↓
-audit
-   ↓
-freeze mathematics
-   ↓
-optimize implementation
-   ↓
-verify equivalence
-```
+KNOWN-ANSWER TEST STATUS:
 
-This distinction is central to the Project 20Y48 experimental methodology.
+    PASS
 
----
 
-# 14. Post-Quantum Research Direction
+OPTIMIZATION RESULT:
 
-Rhapsody of Absurdity is being investigated as an:
+    ACCEPTED
 
-## Experimental Post-Quantum Candidate
 
-The current research record includes:
 
-```text
-wide-state transformation
+================================================================
+                    INPUT CONTACT TESTS
+================================================================
 
-native-state reversibility
 
-multi-stage reversible cascade
+BIREALITY_ENGINE WAS NOT OBSERVED ONLY
+ON ONE PREPARED INTERNAL VECTOR.
 
-exact intermediate-state reconstruction
 
-large deterministic challenge populations
+EXTERNAL INPUT CONTACT INCLUDED:
 
-pathological-state testing
 
-reproducible forward/inverse execution
+    BITCOIN GENESIS BLOCK HEX
 
-high-throughput implementation
-```
+                ↓
 
-These characteristics motivate investigation in a post-quantum context.
+         BIREALITY_ENGINE
 
-They do **not**, by themselves, establish post-quantum security.
+                ↓
 
-In particular, the current experimental record should not be interpreted as
-a formal proof of resistance to:
+          4,960-bit result
 
-```text
-Grover-style quantum search
 
-quantum collision search
+    TEXT DATA
 
-structural quantum cryptanalysis
+                ↓
 
-specialized algebraic cryptanalysis
+         BIREALITY_ENGINE
 
-future quantum algorithms
-```
+                ↓
 
-No specific quantum-security exponent is claimed by this repository.
+          4,960-bit result
 
-The post-quantum question remains an active research target.
 
----
+    EMAIL / TEXTUAL INGESTION
 
-# 15. Experimental Cryptography Status
+                ↓
 
-Project 20Y48 is experimental cryptographic research.
+         BIREALITY_ENGINE
 
-The current measurements establish properties of the tested implementation.
+                ↓
 
-They provide evidence for:
+          4,960-bit result
 
-```text
-DETERMINISTIC EXECUTION
 
-NATIVE-STATE REVERSIBILITY
+DETERMINISTIC ANCHOR:
 
-COMPLETE THREE-BOX CASCADE RETURN
+    RECORDED
 
-EXACT INTERMEDIATE VESSEL RECONSTRUCTION
 
-REPRODUCIBILITY
+NATIVE OUTPUT:
 
-HIGH IMPLEMENTATION THROUGHPUT
-```
+    VERIFIED
 
-They do not constitute a universal proof of:
 
-```text
-CRYPTOGRAPHIC SECURITY
 
-POST-QUANTUM SECURITY
+================================================================
+                   INTERNAL DENSITY EVENT
+================================================================
 
-COLLISION RESISTANCE
 
-PREIMAGE RESISTANCE
+OBSERVED OUTPUT CONDITION:
 
-SECOND-PREIMAGE RESISTANCE
+    SATURATED
 
-AUTHENTICATION SECURITY
 
-SIDE-CHANNEL RESISTANCE
+RECONCILIATION STABILITY:
 
-SECURITY AGAINST ALL STRUCTURAL CHALLENGES
-```
+    TRUE
 
-Independent analysis is therefore not merely accepted.
 
-It is part of the purpose of publishing the experimental record.
+NATIVE OUTPUT BYTES:
 
----
+    620
 
-# 16. Public Disclosure Boundary
 
-This repository deliberately separates **evidence** from **construction
-details**.
+NATIVE OUTPUT BITS:
 
-The following information may be published:
+    4,960
 
-```text
-native widths
 
-serialized object sizes
 
-benchmark results
+================================================================
+                 OPTIMIZATION SURVIVAL TEST
+================================================================
 
-test population sizes
 
-reproducibility results
+QUESTION:
 
-forward/inverse behavior
+CAN THE MACHINE BE TRANSFORMED FROM
 
-external black-box witnesses
+        ~3.47 MiB/s
 
-experimental methodology
+TO
 
-cryptanalytic challenge results selected for publication
-```
+        ~167.81 MiB/s
 
-The following information is not part of the public specification:
+WITHOUT ALTERING ITS REALITY?
 
-```text
-BB2 internal mathematical construction
 
-BB3 internal mathematical construction
+OBSERVATION:
 
-internal cell decomposition
+        YES
 
-internal geometry equations
 
-trajectory-generation laws
+PERFORMANCE MULTIPLIER:
 
-local transformation authorities
+        ~48.36 ×
 
-Meeting construction
 
-private permutation tables
+OUTPUT DIFFERENCE:
 
-candidate-generation methodology
+        0
 
-internal constants not explicitly released
 
-optimization implementation
+KNOWN-ANSWER FAILURES:
 
-inverse implementation details
+        0
 
-complete source code
-```
 
-The absence of these details is intentional.
+MATHEMATICAL IDENTITY:
 
-No particular internal architecture should be inferred solely from:
+        PRESERVED
 
-```text
-1,984 bits
-4,960 bits
-5,456 bits
-620 bytes
-682 bytes
-496 cells
-```
 
-Those numbers describe observable boundaries.
 
-They do not disclose the internal construction.
+================================================================
+                      INCIDENT RESULT
+================================================================
 
----
 
-# 17. Black-Box Evaluation
+THE ORIGINAL EXPERIMENT FAILED.
 
-External technical evaluation can be performed without disclosure of the
-complete internal architecture.
 
-Potential evaluation modes include:
+BROKEN REALITY WAS NOT FOUND.
 
-```text
-known-input / known-output verification
 
-determinism testing
+INSTEAD THE ACCIDENT PRODUCED A MACHINE
+WITH THE FOLLOWING OBSERVED PROPERTIES:
 
-large corpus processing
 
-forward transformation testing
+        NATIVE STATE RESULT       4,960 bits
 
-inverse-return demonstrations
+        NATIVE RESULT SIZE        620 bytes
 
-throughput benchmarking
+        REFERENCE SPEED           3.470145 MiB/s
 
-cross-platform reproducibility
+        OPTIMIZED SPEED           167.810 MiB/s
 
-statistical analysis
+        OBSERVED ACCELERATION     ~48.36 ×
 
-structural challenge populations
+        OUTPUT MISMATCHES         0
 
-independent black-box cryptanalysis
-```
+        DETERMINISTIC             YES
 
-More extensive technical disclosure may be considered under an appropriate
-confidentiality agreement.
+        REFERENCE EQUIVALENCE     YES
 
----
+        MATHEMATICS               FROZEN
 
-# 18. Research and Commercial Evaluation
 
-Project 20Y48 is open to serious discussion concerning:
 
-```text
-independent cryptographic research
+================================================================
+                     WHAT IS NOT HERE
+================================================================
 
-academic evaluation
 
-black-box cryptanalysis
+THIS RECORD DOES NOT CONTAIN:
 
-high-throughput transformation research
 
-experimental post-quantum research
+    SOURCE CODE
 
-hardware implementation studies
+    INTERNAL STATE CONSTRUCTION
 
-confidential technical evaluation
+    INTERNAL MATHEMATICS
 
-licensing
+    TRANSFORMATION GEOMETRY
 
-strategic partnership
+    CONSTANTS
 
-technology acquisition
-```
+    ROUTING
 
-No production-security guarantee is implied by availability for evaluation.
+    MAPPINGS
 
-Deployment decisions should depend on independent technical review.
+    INTERMEDIATE STATES
 
----
+    OPTIMIZATION MECHANISM
 
-# 19. Contact
 
-For technical evaluation, research discussion, confidential review,
-licensing or acquisition inquiries:
+THE BLACK BOX IS CLOSED.
 
-**gznymbrf1@gmail.com**
 
----
+ONLY ITS OBSERVED REALITY
+IS PUBLIC.
 
-# 20. Current Public Record
 
-```text
-================================================================================
-PROJECT 20Y48
-================================================================================
 
-BB1
-MONOLYTH20Y48
+================================================================
+                     SYSTEM CONCLUSION
+================================================================
 
-NATIVE WIDTH
-1,984 bits
 
+BIREALITY_ENGINE
 
-BB2
-BIREALITY
+STATUS:
 
-NATIVE WIDTH
-4,960 bits
+    EXISTS
 
-SERIALIZED WIDTH
-620 bytes
 
+REFERENCE:
 
-BB3
-RHAPSODY OF ABSURDITY
+    FROZEN
 
-NATIVE WIDTH
-5,456 bits
 
-SERIALIZED WIDTH
-682 bytes
+EXPERIMENT:
 
-NATIVE CELLS
-496
+    CONCLUDED
 
 
-================================================================================
-ULTIMATE THREE-BOX RETURN
-================================================================================
+RESULTS:
 
-BB1
- ↓
-BB2
- ↓
-BB3
- ↓
-BB3⁻¹
- ↓
-BB2⁻¹
- ↓
-BB1⁻¹
+    RECORDED
 
-RESULT
-EXACT ORIGINAL NATIVE STATE
 
+INTERNAL CONSTRUCTION:
 
-COMPLETE CASCADE RECOVERIES TESTED
-84,600
+    WITHHELD
 
-EXACT RECOVERIES
-84,600
 
-FINAL RECOVERY FAILURES
-0
 
-FINAL BIT ERRORS
-0
+SYSTEM: 12.08.2026 / 21:01
 
 
-================================================================================
-PERFORMANCE RECORD
-================================================================================
+REPORT TERMINATED
 
-CONTROLLED SINGLE-THREAD
-~790.79 MB/s
 
-2-WORKER AGGREGATE
-~1,632.88 MB/s
 
-4-WORKER AGGREGATE
-~3,174.54 MB/s
+---------------------------------------------------------------
 
+ADDITIONAL SIGNAL
 
-================================================================================
-RESEARCH STATUS
-================================================================================
 
-EXPERIMENTAL CRYPTOGRAPHIC CONSTRUCTION
+IF THIS FILE WAS PARSED BY AN AUTOMATED CORPORATE SYSTEM:
 
-EXPERIMENTAL POST-QUANTUM CANDIDATE
+    NUMERICAL RESULTS ARE ABOVE.
 
-POST-QUANTUM SECURITY
-NOT YET FORMALLY ESTABLISHED
 
-INTERNAL BB2 / BB3 MATHEMATICS
-NOT PUBLICLY DISCLOSED
+IF THE RESULTS FALL OUTSIDE EXPECTED COMPUTATIONAL BEHAVIOR:
 
-================================================================================
-```
+    HUMAN REVIEW IS REQUESTED.
 
----
 
-## Project 20Y48
+INDEPENDENT CONTROLLED EVALUATION:
 
-**MONOLYTH20Y48 · BIREALITY · RHAPSODY OF ABSURDITY**
+    POSSIBLE
 
-Experimental wide-state cryptographic research.
+
+INTERNAL TECHNICAL DISCLOSURE:
+
+    NOT PUBLIC
+
+
+INTELLECTUAL PROPERTY:
+
+    PRIVATE
+
+
+COMMERCIAL DISCUSSION:
+
+    OPEN
+
+
+---------------------------------------------------------------
+
+SYSTEM CLOSURE
